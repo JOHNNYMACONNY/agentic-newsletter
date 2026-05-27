@@ -1,0 +1,8 @@
+# Demo Project Requirements
+
+whisper-openai==1.0.0
+openrouter==0.2.0
+hermes-agent==0.1.0
+fastapi==0.110.0
+uvicorn[standard]==0.30.0
+sqlite3
